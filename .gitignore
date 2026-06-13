@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+backend/dist/
+
+# SQLite database (regenerated + seeded on first run)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Logs / env
+*.log
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Local Claude Code config (machine-specific)
+.claude/settings.local.json
